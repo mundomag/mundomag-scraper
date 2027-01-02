@@ -1,5 +1,5 @@
 *******************************************************************************
-JPL/HORIZONS                  ATLAS (C/2025 N1)            2027-Jan-01 20:41:21
+JPL/HORIZONS                  ATLAS (C/2025 N1)            2027-Jan-02 04:56:53
 Rec #:90004939 (+COV) Soln.date: 2026-Oct-21_09:51:09    # obs: 117 (2025-2026)
  
 IAU76/J2000 helio. ecliptic osc. elements (au, days, deg., period=Julian yrs):
@@ -28,7 +28,7 @@ COMET comments
 
 
 *******************************************************************************
-Ephemeris / API_USER Fri Jan  1 20:41:21 2027 Pasadena, USA      / Horizons    
+Ephemeris / API_USER Sat Jan  2 04:56:54 2027 Pasadena, USA      / Horizons    
 *******************************************************************************
 Target body name: ATLAS (C/2025 N1)               {source: JPL#55}
 Center body name: Earth (399)                     {source: DE441}
